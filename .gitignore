@@ -1,0 +1,6 @@
+node_modules/
+dist/
+PAS.txt
+.env
+*.local
+scripts/*.txt

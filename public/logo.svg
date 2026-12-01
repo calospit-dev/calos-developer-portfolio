@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80">
+  <defs>
+    <!-- Gradient Icona -->
+    <linearGradient id="cpIconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    <!-- Gradient Accento Testo -->
+    <linearGradient id="cpTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <!-- Ombra Icona Morbida -->
+    <filter id="cpGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#2563eb" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <!-- ICONA EMBLEMA HEX-TECH -->
+  <g transform="translate(10, 8)" filter="url(#cpGlow)">
+    <!-- Base Esagonale Smussata -->
+    <path d="M 32 0 L 56 14 A 6 6 0 0 1 59 19 L 59 45 A 6 6 0 0 1 56 50 L 32 64 A 6 6 0 0 1 29 64 L 5 50 A 6 6 0 0 1 2 45 L 2 19 A 6 6 0 0 1 5 14 L 29 0 A 6 6 0 0 1 32 0 Z" fill="url(#cpIconGrad)" />
+
+    <!-- Dettaglio interno scuro tech ad alto contrasto -->
+    <path d="M 31 6 L 51 17.5 L 51 46.5 L 31 58 L 10 46.5 L 10 17.5 Z" fill="#0f172a" opacity="0.94" />
+
+    <!-- Simboli Codice / Nodo Ingresso: < / > stilizzati -->
+    <path d="M 23 23 L 15 32 L 23 41" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M 34 21 L 28 43" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" fill="none" />
+    <path d="M 38 23 L 46 32 L 38 41" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="31" cy="32" r="2.5" fill="#ffffff" />
+  </g>
+
+  <!-- TYPOGRAPHY PER SFONDI CHIARI: "Calos" in Slate-900 ad altissima leggibilità -->
+  <g transform="translate(85, 43)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.5px" fill="#0f172a">Calos</text>
+    <text x="96" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.5px" fill="url(#cpTextGrad)">Pit</text>
+    <circle cx="147" cy="-7" r="3.5" fill="#2563eb" />
+    <text x="1" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.2px" fill="#475569">ENGINEERING &amp; IT SOLUTIONS</text>
+  </g>
+</svg>
