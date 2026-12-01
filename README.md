@@ -33,3 +33,8 @@ Personal developer portfolio built with React, TypeScript, Vite, and Tailwind CS
 ## License
 
 MIT
+
+## Evolution & Changelog
+
+- **Phase 1 — Static & PHP Contact:** Initial portfolio layout with PHP contact endpoint (`public/contact.php`).
+- **Phase 2 — React + TypeScript + Vite (`v1.0.0`):** Rebuilt with modern component architecture, Tailwind CSS, and automated FTP deploy script.

@@ -33,3 +33,8 @@ Portfolio personale da sviluppatore realizzato con React, TypeScript, Vite e Tai
 ## Licenza
 
 MIT
+
+## Evoluzione e Changelog
+
+- **Fase 1 — Struttura Base e Contatti PHP:** Layout iniziale con endpoint PHP per il form contatti (`public/contact.php`).
+- **Fase 2 — React + TypeScript + Vite (`v1.0.0`):** Riscrittura moderna a componenti con Tailwind CSS e script Python di deploy FTP.
